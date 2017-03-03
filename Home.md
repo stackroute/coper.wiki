@@ -5,7 +5,7 @@ Welcome to the coper wiki!
 ### Problems solved in Lucy
 - [Capturing audio input from mic via the browser](#capturing-audio-input-from-mic-via-the-browser)
 - [Continuous data traffic between client (user) and the server](#continuous-data-traffic-between-client-and-the-server)
-- [Identifying by Natural Language Processing](#identifying-by-natural-language-processing)
+- [Identifying intent of speech using Natural Language Processing](#identifying-intent-of-speech-using-natural-language-processing)
 
 ### Capturing audio input from mic via the browser
 
@@ -59,7 +59,7 @@ cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
 proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 
-### Identifying by Natural Language Processing
+### Identifying intent of speech using Natural Language Processing
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,

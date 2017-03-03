@@ -4,7 +4,7 @@ Welcome to the coper wiki!
 
 ### Problems solved in Lucy
 - [Capturing audio input from mic via the browser](#capturing-audio-input-from-mic-via-the-browser)
-- [Continuous data traffic between client (user) and the server](#continuous-data-traffic-between-client-\(user\)-and-the-server)
+- [Continuous data traffic between client (user) and the server](#continuous-data-traffic-between-client-user-and-the-server)
 - [Identifying by Natural Language Processing](#identifying-by-natural-language-processing)
 
 ##### Capturing audio input from mic via the browser

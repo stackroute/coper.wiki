@@ -7,7 +7,7 @@ Welcome to the coper wiki!
 - [Continuous data traffic between client (user) and the server](#continuous-data-traffic-between-client-and-the-server)
 - [Identifying by Natural Language Processing](#identifying-by-natural-language-processing)
 
-##### Capturing audio input from mic via the browser
+### Capturing audio input from mic via the browser
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
@@ -33,7 +33,7 @@ cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
 proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 
-##### Continuous data traffic between client and the server
+### Continuous data traffic between client and the server
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
@@ -59,7 +59,7 @@ cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
 proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 
-##### Identifying by Natural Language Processing
+### Identifying by Natural Language Processing
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,

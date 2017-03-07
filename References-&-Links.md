@@ -1,1 +1,3 @@
+- [Types of Bots: An Overview](http://botnerds.com/types-of-bots/)
+- [About models of Chatbot Architecture](https://hackernoon.com/chatbot-architecture-496f5bf820ed#.bdwbx1yjr)
 - [Advanced Natural Language Processing Tools for Bot Makers – LUIS, Wit.ai, Api.ai and others](https://stanfy.com/blog/advanced-natural-language-processing-tools-for-bot-makers/) 

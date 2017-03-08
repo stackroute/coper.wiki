@@ -1,4 +1,6 @@
 ### Negative Test Cases
+- Client (browser etc.,) is not connected to server (either due to user is offline or internet is not working or timing out), upon which if a command is received (either by voice or text etc.,) system should be responsive enough to inform the user about the problem and politely refuse to work
+
 - When user types something, which is in other language or font, which Lucy cannot understand 
      - Eg. 
          - `$#@!*??`  

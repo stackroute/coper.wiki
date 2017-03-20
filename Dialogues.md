@@ -15,9 +15,9 @@ Currently offered services (planned)
 ### Dialog scenarios for Code Review / Quality Checks
 
 - Dialog : ''
-     - Possible utterances 
-       - a
-       - b
-       - c
+ - Possible utterances 
+  - a
+  - b
+  - c
 
  

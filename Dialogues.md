@@ -107,27 +107,21 @@ Currently offered services (planned)
 
 - Dialog : 'Tell me Definition for "(any term you want to ask)".'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'what is "any term"?'
+  -b 'Define "any term" for me.'
+  -c 'can you help me with "any term"?'
 
 - Dialog : 'can you open Wikipedia for "(any term you want to ask)". '
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'i want to know definition of "any term" according to Wikipedia.'
+  -b 'is this text has some Wikipedia link?'
+  -c 'is "any term" available in Wikipedia?'
 
 - Dialog : "tell me History of any personality."
  - Possible utterances 
-  -a
-  -b
-  -c
-
-- Dialog : "definition of any term in Wikipedia "
- - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'can you update me with the history of "any term"?'
+  -b 'i am not aware of "any term" is their any history for this?'
+  -c 'update me with the history of "any term".'
 
 
 ### Dialog scenarios for Oxygen
@@ -136,15 +130,15 @@ Currently offered services (planned)
  
 - Dialog : 'Tell me micro-services integrated with oxygen'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a "tell me the scenerios where i can apply oxygen currently."
+  -b "list varoius microservices used in oxygen."
+  -c " i don't know where to use oxygen."
 
 - Dialog : 'Update me with Backlogs of oxygen.'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'where oxygen lacks behind for now?.'
+  -b 'what more features can be added to oxygen?'
+  -c 'do oxygen have some backlogs?'
 
 
  

@@ -11,5 +11,13 @@ Currently offered services (planned)
 
 5. Oxygen : Fetch document for the specified concepts and/or intent which user requests from Oxygen - Semantic Document Indexer
 
-6. 
+
+### Dialog scenarios for Code Review / Quality Checks
+
+- Dialog : ''
+     - Possible utterances 
+      - a
+      - b
+      - c
+
  

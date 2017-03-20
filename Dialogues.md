@@ -97,9 +97,9 @@ Currently offered services (planned)
 
 - Dialog :'Tell me The Singer or Lyricist for the song (any song title)' 
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'Who is the singer for this song?'
+  -b 'who has written this song?'.
+  -c 'who sang this beautiful song?'
 
 
 ### Dialog scenarios for Wiki

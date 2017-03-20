@@ -16,8 +16,8 @@ Currently offered services (planned)
 
 - Dialog : ''
      - Possible utterances 
-      - a
-      - b
-      - c
+       - a
+       - b
+       - c
 
  

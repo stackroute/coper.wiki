@@ -44,22 +44,22 @@ Currently offered services (planned)
 
 - Dialog : 'Show me the Stories and their owners for Sprint number(e.g.6).'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'Show me all the stories with their owners for sprint 6.'
+  -b 'update me with the details of stories for current sprint.'
+  -c 'are their any stories planned for this week?'
 
 - Dialog : 'Give me Last Sprint Backlogs.'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'where did we failed in last Sprint?'
+  -b 'are their any backlogs for the last sprint?'
+  -c 'show me the pending tasks and stories from last week.'
 
 - Dialog : 'Give me Tasks in Progress,Ready for Test and New Tasks for today.'
  - Possible utterances 
-  -a
-  -b
-  -c
-
+  -a 'Check the current Task status  for me Lucy!'
+  -b 'I don't know whick tasks are new,in progress or ready.can you update me with this?'
+  -c 'show me the task plan for today.'
+ 
 - Dialog : 'Create a new Story "create subscription view component" and add it to sprint 6.'
  - Possible utterances 
   -a

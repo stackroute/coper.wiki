@@ -57,20 +57,20 @@ Currently offered services (planned)
 - Dialog : 'Give me Tasks in Progress,Ready for Test and New Tasks for today.'
  - Possible utterances 
   -a 'Check the current Task status  for me Lucy!'
-  -b 'I don't know whick tasks are new,in progress or ready.can you update me with this?'
+  -b 'I don't know which tasks are new,in progress or ready.can you update me with this?'
   -c 'show me the task plan for today.'
  
 - Dialog : 'Create a new Story "create subscription view component" and add it to sprint 6.'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'add a new story "create subscription view component" to the current sprint.'
+  -b 'Fetch a new story "create subscription view component" to this week's sprint. '
+  -c 'update my sprint with a new story "create subscription view component".'
 
 - Dialog :'Move task "Client Side Authentication" from Progress to ready for test.'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'update the status for task "Client Side Authentication" to ready for test.'
+  -b 'drag and drop this task to ready for test.'
+  -c 'this task is no longer in progress.please update it.'
 
 
 ### Dialog scenarios for Karaoke
@@ -78,21 +78,22 @@ Currently offered services (planned)
 
 - Dialog :'Give me the Lyrics of The Song (any song Title or some clause related to it)'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'i want to learn the song "song name".'
+  -b 'can you show me the complete song lyrics for the song "song name"?'
+  -c 'i would love to sing the song "song name" Lucy! give me the lyrics.'
+  -d 'but i don't know the lyrics of this  song!'
 
 - Dialog : 'Stop Tracking the Lyrics for me Lucy!!'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'i just need to know the lyrics.'
+  -b 'don't fetch my words Lucy !i want to sing on my own.'
+  -c 'i don't want to sing.show me just the lyrics.'
 
 - Dialog : 'Teach me The Correct Pronunciation for word(any word in the song Lyrics)'
  - Possible utterances 
-  -a
-  -b
-  -c
+  -a 'can you tell me what is this word?'
+  -b 'i am not able to sing it properly.teach me Lucy.'
+  -c 'am i right in reading down the lyrics?'
 
 - Dialog :'Tell me The Singer or Lyricist for the song (any song title)' 
  - Possible utterances 
